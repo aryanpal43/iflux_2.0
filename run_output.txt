@@ -1,0 +1,124 @@
+﻿cargo :    Compiling 
+synstructure v0.13.2
+At line:1 char:1
++ cargo run 2>&1 | 
+Out-File -FilePath 
+run_output.txt -Encoding 
+utf8
++ ~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (   
+    Compiling synstruct   
+ ure v0.13.2:String) [    
+], RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+   Compiling 
+zerovec-derive v0.11.3
+   Compiling displaydoc 
+v0.2.5
+   Compiling serde_derive 
+v1.0.228
+   Compiling windows-sys 
+v0.61.2
+   Compiling 
+tracing-attributes v0.1.31
+   Compiling 
+parking_lot_core v0.9.12
+error: dlltool could not 
+create import library 
+with 
+C:\MinGW\bin\dlltool.exe 
+-d D:\iflux\iflux2.0\iflux
+-admin\target\debug\deps\r
+ustcgnScJm\kernel32.dll_im
+ports.def -D kernel32.dll 
+-l D:\iflux\iflux2.0\iflux
+-admin\target\debug\deps\r
+ustcgnScJm\kernel32.dll_im
+ports.lib -m i386:x86-64 
+-f --64 
+--no-leading-underscore 
+--temp-prefix D:\iflux\ifl
+ux2.0\iflux-admin\target\d
+ebug\deps\rustcgnScJm\kern
+el32.dll:
+       
+       
+C:\MinGW\bin\dlltool.exe: 
+Can't create .lib file: D:
+\iflux\iflux2.0\iflux-admi
+n\target\debug\deps\rustcg
+nScJm\kernel32.dll_imports
+.lib: Invalid bfd 
+targetΓÉì
+       
+
+error: could not compile 
+`parking_lot_core` (lib) 
+due to 1 previous error
+warning: build failed, 
+waiting for other jobs to 
+finish...
+error: dlltool could not 
+create import library 
+with 
+C:\MinGW\bin\dlltool.exe 
+-d D:\iflux\iflux2.0\iflux
+-admin\target\debug\deps\r
+ustcqmfg51\ntdll.dll_impor
+ts.def -D ntdll.dll -l D:\
+iflux\iflux2.0\iflux-admin
+\target\debug\deps\rustcqm
+fg51\ntdll.dll_imports.lib
+ -m i386:x86-64 -f --64 
+--no-leading-underscore 
+--temp-prefix D:\iflux\ifl
+ux2.0\iflux-admin\target\d
+ebug\deps\rustcqmfg51\ntdl
+l.dll:
+       
+       
+C:\MinGW\bin\dlltool.exe: 
+Can't create .lib file: D:
+\iflux\iflux2.0\iflux-admi
+n\target\debug\deps\rustcq
+mfg51\ntdll.dll_imports.li
+b: Invalid bfd targetΓÉì
+       
+
+error: could not compile 
+`windows-sys` (lib) due 
+to 1 previous error
+error: dlltool could not 
+create import library 
+with 
+C:\MinGW\bin\dlltool.exe 
+-d D:\iflux\iflux2.0\iflux
+-admin\target\debug\deps\r
+ustc9iZh8e\ntdll.dll_impor
+ts.def -D ntdll.dll -l D:\
+iflux\iflux2.0\iflux-admin
+\target\debug\deps\rustc9i
+Zh8e\ntdll.dll_imports.lib
+ -m i386:x86-64 -f --64 
+--no-leading-underscore 
+--temp-prefix D:\iflux\ifl
+ux2.0\iflux-admin\target\d
+ebug\deps\rustc9iZh8e\ntdl
+l.dll:
+       
+       
+C:\MinGW\bin\dlltool.exe: 
+Can't create .lib file: D:
+\iflux\iflux2.0\iflux-admi
+n\target\debug\deps\rustc9
+iZh8e\ntdll.dll_imports.li
+b: Invalid bfd targetΓÉì
+       
+
+error: could not compile 
+`windows-sys` (lib) due 
+to 1 previous error

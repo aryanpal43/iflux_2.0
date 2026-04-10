@@ -1,0 +1,108 @@
+﻿cargo :    Compiling 
+windows-sys v0.61.2
+At line:1 char:1
++ cargo check 2>&1 | 
+Out-File -FilePath 
+check_errors_2.txt 
+-Encoding ut ...
++ ~~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (   
+    Compiling windows-s   
+ ys v0.61.2:String) []    
+, RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+   Compiling serde 
+v1.0.228
+    Checking 
+percent-encoding v2.3.2
+   Compiling 
+pin-project-lite v0.2.17
+   Compiling futures-core 
+v0.3.32
+   Compiling 
+icu_properties v2.2.0
+    Checking tokio v1.51.1
+   Compiling 
+icu_normalizer v2.2.0
+    Checking 
+crypto-common v0.1.7
+    Checking block-buffer 
+v0.10.4
+    Checking tracing-core 
+v0.1.36
+   Compiling getrandom 
+v0.3.4
+    Checking 
+icu_normalizer_data v2.2.0
+error: dlltool could not 
+create import library 
+with 
+C:\MinGW\bin\dlltool.exe 
+-d D:\iflux\iflux2.0\iflux
+-admin\target\debug\deps\r
+ustc80YWfM\bcryptprimitive
+s.dll_imports.def -D 
+bcryptprimitives.dll -l D:
+\iflux\iflux2.0\iflux-admi
+n\target\debug\deps\rustc8
+0YWfM\bcryptprimitives.dll
+_imports.lib -m 
+i386:x86-64 -f --64 
+--no-leading-underscore 
+--temp-prefix D:\iflux\ifl
+ux2.0\iflux-admin\target\d
+ebug\deps\rustc80YWfM\bcry
+ptprimitives.dll:
+       
+       
+C:\MinGW\bin\dlltool.exe: 
+Can't create .lib file: D:
+\iflux\iflux2.0\iflux-admi
+n\target\debug\deps\rustc8
+0YWfM\bcryptprimitives.dll
+_imports.lib: Invalid bfd 
+targetΓÉì
+       
+
+    Checking 
+icu_properties_data v2.2.0
+error: could not compile 
+`getrandom` (lib) due to 
+1 previous error
+warning: build failed, 
+waiting for other jobs to 
+finish...
+error: dlltool could not 
+create import library 
+with 
+C:\MinGW\bin\dlltool.exe 
+-d D:\iflux\iflux2.0\iflux
+-admin\target\debug\deps\r
+ustcPehoF5\ntdll.dll_impor
+ts.def -D ntdll.dll -l D:\
+iflux\iflux2.0\iflux-admin
+\target\debug\deps\rustcPe
+hoF5\ntdll.dll_imports.lib
+ -m i386:x86-64 -f --64 
+--no-leading-underscore 
+--temp-prefix D:\iflux\ifl
+ux2.0\iflux-admin\target\d
+ebug\deps\rustcPehoF5\ntdl
+l.dll:
+       
+       
+C:\MinGW\bin\dlltool.exe: 
+Can't create .lib file: D:
+\iflux\iflux2.0\iflux-admi
+n\target\debug\deps\rustcP
+ehoF5\ntdll.dll_imports.li
+b: Invalid bfd targetΓÉì
+       
+
+error: could not compile 
+`windows-sys` (lib) due 
+to 1 previous error

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iFlux Telephony Admin</title>
+    <style>
+        :root {
+            --primary: #00f2fe;
+            --secondary: #4facfe;
+            --bg: #0f172a;
+            --card-bg: #1e293b;
+            --text: #f8fafc;
+        }
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            display: flex;
+            height: 100vh;
+        }
+        .sidebar {
+            width: 260px;
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(10px);
+            border-right: 1px solid rgba(255,255,255,0.1);
+            padding: 2rem;
+        }
+        .main {
+            flex: 1;
+            padding: 2rem;
+            overflow-y: auto;
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+        .card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 1.5rem;
+            border: 1px solid rgba(255,255,255,0.05);
+            transition: transform 0.2s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+        }
+        h1, h2 { 
+            background: linear-gradient(to right, var(--primary), var(--secondary)); 
+            -webkit-background-clip: text; 
+            background-clip: text;
+            -webkit-text-fill-color: transparent; 
+        }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <h2>iFlux Admin</h2>
+        <nav>
+            <p>Dashboard</p>
+            <p>Calls</p>
+            <p>Extensions</p>
+            <p>System Logs</p>
+        </nav>
+    </div>
+    <div class="main">
+        <div class="header">
+            <h1>Telephony Overview</h1>
+            <div>Database: <span style="color: {% if db_status == "Connected" %} #4ade80 {% else %} #f87171 {% endif %}; text-transform: uppercase; font-weight: bold; letter-spacing: 1px;">{{ db_status }}</span></div>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <h3>Active Calls</h3>
+                <p style="font-size: 2rem; font-weight: bold;">12</p>
+                <small>+2 from last hour</small>
+            </div>
+            <div class="card">
+                <h3>Registered Extensions</h3>
+                <p style="font-size: 2rem; font-weight: bold;">84</p>
+                <small>95% availability</small>
+            </div>
+            <div class="card">
+                <h3>FreeSWITCH Status</h3>
+                <p style="color: #4ade80;">Connected</p>
+                <small>v1.10.x</small>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
